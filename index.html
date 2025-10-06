@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EHS Tracker - Main</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>EHS Tracker</h1>
+    <nav>
+        <a href="history.html">Go to History</a>
+    </nav>
+    <form id="itemForm">
+        <input type="text" id="itemName" placeholder="Item Name" required>
+        <input type="text" id="itemLocation" placeholder="Location" required>
+        <input type="month" id="itemMonth" required>
+        <button type="submit">Add Item</button>
+    </form>
+    <input type="text" id="searchLocation" placeholder="Search by Location">
+    <div id="itemCards"></div>
+    <script src="app.js"></script>
+</body>
+</html>
